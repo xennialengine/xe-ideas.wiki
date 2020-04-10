@@ -1,0 +1,1 @@
+xe-ideas is an app that helps you keep track with your ideas, and discuss them with friends.
